@@ -280,6 +280,7 @@ ChromeAppHeroes, Write a Chinese manual for the excellent Chrome plugin, let the
 | [Gitako - Github file tree](https://chrome.google.com/webstore/detail/gitako-github-file-tree/giljefjcheohhamkjphiebfjnlphnokk)| [EnixCoda](https://github.com/EnixCoda) | [Github仓库地址](https://github.com/EnixCoda/Gitako) | 功能上类似于大名鼎鼎的 Octotree ，但是用了更现代化的前端工具，性能好很多。 |
 | [GITHUBER](https://chrome.google.com/webstore/detail/githuber/janmcneaglgklfljjcpihkkomeghljnf)| [zhuowenli](https://github.com/zhuowenli) | [Github仓库地址](https://github.com/zhuowenli/githuber) | 这是一个帮助 GitHub 开发者每日发现优质内容的 Chrome 主页拓展。 |
 | [GLaDOS](https://chrome.google.com/webstore/detail/glados/dhjjibbeddglobeoapgppnlnmijajfbb) | [glados-network](https://github.com/glados-network) | [Github 仓库地址](https://github.com/glados-network/GLaDOS) | GLaDOS is trustable networking manager, a system to master your network. |
+| [Scanify Web Guardian](https://chromewebstore.google.com/detail/scanify-web-guardian/iiailphaegkfbdjfbelkpfeciakdcobf) | [Karim Al Anani](https://github.com/techkar1m) | [扩展源码](https://github.com/techkar1m/ShieldScan-AI2/tree/main/shieldscan/extension) | 在 Chrome 网页及网页版 Gmail、Outlook 的链接旁显示风险评分和钓鱼警告。注册免费 Scanify 账号可一次性获得 1,000 个免费 API 额度。 |
 
 
 ![造福人类.png](https://raw.githubusercontent.com/zhaoolee/ChromeAppHeroes/master/README/1710679297967C1J1dW7b.png)
