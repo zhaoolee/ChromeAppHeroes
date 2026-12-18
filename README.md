@@ -21,7 +21,7 @@ ChromeAppHeroes, Write a Chinese manual for the excellent Chrome plugin, let the
 
 - [133《Shift Translator Hover Toggle》调用Chrome自带的离线翻译API，沉浸式翻译的平替](https://zhaoolee.com/ChromeAppHeroes/#/133-shift-translator-hover-toggle.md)
 
-- [132《Gemini NanoBanana Watermark Remover》提升AI生图幸福感！油猴脚本自动移除NanaBanana水印](https://zhaoolee.com/ChromeAppHeroes/#/132-gemini-nano-banana-watermark-remover.md)
+- [132《Gemini NanoBanana Watermark Remover》提升AI生图幸福感！油猴脚本自动移除NanoBanana水印](https://zhaoolee.com/ChromeAppHeroes/#/132-gemini-nano-banana-watermark-remover.md)
 
 - [131《uBlock Origin Lite》自动屏蔽油管贴脸广告😅，Chrome扩展工具进入MV3时代的去广告神器](https://zhaoolee.com/ChromeAppHeroes/#/131-ublock-origin-lite.md)
 
@@ -298,7 +298,7 @@ ChromeAppHeroes, Write a Chinese manual for the excellent Chrome plugin, let the
 
 大模型时代，垃圾信息满天飞，假新闻，假图片的制作成本越来越低，作为一个开发者，能从海外新闻找信息来源，读流畅阅读英文原版文档，可以让我们的认知更符合现实，不让道心蒙尘。
 
-### [132《Gemini NanoBanana Watermark Remover》提升AI生图幸福感！油猴脚本自动移除NanaBanana水印](https://zhaoolee.com/ChromeAppHeroes/#/132-gemini-nano-banana-watermark-remover.md)
+### [132《Gemini NanoBanana Watermark Remover》提升AI生图幸福感！油猴脚本自动移除NanoBanana水印](https://zhaoolee.com/ChromeAppHeroes/#/132-gemini-nano-banana-watermark-remover.md)
 
 ![](./docs/132-gemini-nano-banana-watermark-remover.assets/a6d2a9799da8d7033a092e1dafd71e793542db2f58c229f8e1b7e641fd2f22da.gif)
 
