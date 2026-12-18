@@ -1,5 +1,5 @@
 ---
-title: 132《Gemini NanoBanana Watermark Remover》提升AI生图幸福感！油猴脚本自动移除NanaBanana水印
+title: 132《Gemini NanoBanana Watermark Remover》提升AI生图幸福感！油猴脚本自动移除NanoBanana水印
 ---
 
 Gemini NanoBanana确实很好用，对比其它的生图AI，真的是断档的强。但是在网页生成的图片右下角总是有个水印，这里分享一个油猴脚本自动移除右下角水印的方法。
